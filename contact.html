@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact AstronAI - Get in Touch with Our Creative Team">
+    <title>Contact - AstronAI</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="contact-page">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>ASTRON<span class="ai-accent">AI</span></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Let's Create Together</h1>
+            <p>Reach out to discuss your next AI-powered creative project</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <h2>Send us a Message</h2>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="Your Name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="your@email.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company">Company / Studio</label>
+                            <input type="text" id="company" name="company" placeholder="Your Company Name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="project">Project Type *</label>
+                            <select id="project" name="project" required>
+                                <option value="">Select a Project Type</option>
+                                <option value="ai-movie">AI Movie</option>
+                                <option value="ai-ad">AI Advertisement</option>
+                                <option value="hyper-realistic">Hyper-Realistic Visuals</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="budget">Budget Range</label>
+                            <select id="budget" name="budget">
+                                <option value="">Select Budget Range</option>
+                                <option value="under-5k">Under $5K</option>
+                                <option value="5k-15k">$5K - $15K</option>
+                                <option value="15k-50k">$15K - $50K</option>
+                                <option value="50k-plus">$50K+</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="timeline">Timeline *</label>
+                            <select id="timeline" name="timeline" required>
+                                <option value="">Select Timeline</option>
+                                <option value="urgent">Urgent (1-2 weeks)</option>
+                                <option value="soon">Soon (1-2 months)</option>
+                                <option value="flexible">Flexible (3+ months)</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Tell Us About Your Vision *</label>
+                            <textarea id="message" name="message" required placeholder="Describe your creative vision, project goals, and any specific requirements..."></textarea>
+                        </div>
+                        
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="agree" name="agree" required>
+                            <label for="agree">I agree to share my project details with the AstronAI team</label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                        
+                        <div class="form-message" id="formMessage"></div>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="contact-info-wrapper">
+                    <h2>Get in Touch</h2>
+                    
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <p><a href="mailto:hello@astronai.com">hello@astronai.com</a></p>
+                        <p class="small">We respond within 24 hours</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h3>Social Media</h3>
+                        <p>Follow us for the latest projects and updates:</p>
+                        <ul class="social-links">
+                            <li><a href="#" target="_blank">Instagram</a></li>
+                            <li><a href="#" target="_blank">Twitter</a></li>
+                            <li><a href="#" target="_blank">LinkedIn</a></li>
+                            <li><a href="#" target="_blank">YouTube</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h3>Based In</h3>
+                        <p>Los Angeles, CA</p>
+                        <p class="small">With global team members across multiple time zones</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h3>Response Time</h3>
+                        <p>Monday - Friday: Within 24 hours</p>
+                        <p>Weekends: Within 48 hours</p>
+                    </div>
+                    
+                    <div class="cta-box">
+                        <h3>Ready to Start?</h3>
+                        <p>Schedule a call with our creative team to explore your project possibilities.</p>
+                        <a href="#" class="btn btn-secondary">Schedule Call</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>How long does a project take?</h3>
+                    <p>Project timelines vary based on scope. Simple projects can be completed in 1-2 weeks, while feature films may take 2-3 months. We discuss timeline expectations during your initial consultation.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>What formats can you deliver?</h3>
+                    <p>We deliver in all major formats: MP4, MOV, ProRes, DCP, and more. We ensure compatibility with your distribution platform and technical requirements.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Can you match my brand guidelines?</h3>
+                    <p>Absolutely. We work closely with your brand team to ensure every visual element aligns with your brand identity, color palette, and creative guidelines.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Do you offer revisions?</h3>
+                    <p>Yes! We include revision rounds in our standard packages. We iterate with you until you're completely satisfied with the final product.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>What about licensing and rights?</h3>
+                    <p>All content created is fully licensed to you. You own the rights to all deliverables and can use them as you wish for your projects.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Do you work with startups and small studios?</h3>
+                    <p>We love working with creators at all levels. We offer flexible packages and pricing to accommodate projects of all sizes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>AstronAI</h4>
+                    <p>Where AI meets cinema. Redefining visual storytelling.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <ul class="social-links">
+                        <li><a href="#" target="_blank">Instagram</a></li>
+                        <li><a href="#" target="_blank">Twitter</a></li>
+                        <li><a href="#" target="_blank">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AstronAI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
